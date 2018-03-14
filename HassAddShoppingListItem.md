@@ -276,7 +276,7 @@ scrub brush
 sponges
 toilet bowl cleaners
 towels
-
+```
 # Training Examples
 ```
 Let's get [beer](item) while we are at the store
