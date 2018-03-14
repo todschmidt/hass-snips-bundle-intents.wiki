@@ -1,1 +1,0 @@
-Here are the English definitions for the Snips Intents.
