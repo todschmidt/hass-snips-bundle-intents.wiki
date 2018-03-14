@@ -1,1 +1,1 @@
-Welcome to the hass-snips-config-en wiki!
+Welcome to the hass-snips-config wiki!
