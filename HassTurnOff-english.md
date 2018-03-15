@@ -1,5 +1,4 @@
 # Slots
-#
 # name
 ```
 light, lights
