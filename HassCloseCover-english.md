@@ -1,6 +1,6 @@
 # Slots
 
-# cover
+## cover
 ```
 garage door
 garage door switch, garage door switches, garage switch, garage switches
