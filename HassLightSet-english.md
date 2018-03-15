@@ -1,7 +1,7 @@
 # Slots
 
-# brightness/builtin
-# name
+## brightness/builtin
+## name
 
 garage door
 garage door switch, garage door switches, garage switch, garage switches
@@ -11,7 +11,7 @@ blinds
 living room blinds
 dining room blinds
 
-# color
+## color
 
 White
 Yellow
