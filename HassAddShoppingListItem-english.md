@@ -1,6 +1,6 @@
 # Slots
 
-# item
+## item
 ```
 milk
 egg
