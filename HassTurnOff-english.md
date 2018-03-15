@@ -1,5 +1,6 @@
 # Slots
-# name
+
+## name
 ```
 light, lights
 switch, switches
