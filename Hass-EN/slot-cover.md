@@ -1,4 +1,5 @@
----entity_pyG7YeovGGG:
+```yaml
+entity_pyG7YeovGGG:
   name: cover
   values:
   - garage door
@@ -31,4 +32,4 @@
   - living room blinds
   - dining room blinds
   - skylight
----
+```

@@ -1,4 +1,5 @@
----intent_w8nAowzvKnB:
+```yaml
+intent_w8nAowzvKnB:
   name: HassShoppingListAddItem
   training_examples:
   - Let's get [beer](item) while we are at the store
@@ -8,4 +9,4 @@
   - Add [wine](item) to my list
   - Remind me to get [bread](item) at the store
   - Add [eggs](item) to my shopping list
----
+```

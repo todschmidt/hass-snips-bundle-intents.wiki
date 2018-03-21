@@ -1,4 +1,5 @@
----intent_qKk0NDOZDlx:
+```yaml
+intent_qKk0NDOZDlx:
   name: HassTurnOn
   training_examples:
   - turn on [garage door switch](name)
@@ -11,4 +12,4 @@
   - turn [media player](name) on
   - turn [switch](name) on
   - turn [lights](name) on
----
+```

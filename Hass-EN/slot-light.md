@@ -1,4 +1,5 @@
----entity_gpMyZobQmmA:
+```yaml
+entity_gpMyZobQmmA:
   name: light
   values:
   - light
@@ -33,4 +34,4 @@
   - basement light
   - outside lights
   - garden light
----
+```

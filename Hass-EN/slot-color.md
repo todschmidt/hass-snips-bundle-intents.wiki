@@ -1,4 +1,5 @@
----entity_5AX3eGqn18w:
+```yaml
+entity_5AX3eGqn18w:
   name: color
   values:
   - White
@@ -57,4 +58,4 @@
   - Green
   - Blue
   - Navy
----
+```

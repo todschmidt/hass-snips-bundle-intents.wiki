@@ -1,4 +1,5 @@
----intent_qKzwyzADXQ3:
+```yaml
+intent_qKzwyzADXQ3:
   name: HassTurnOff
   training_examples:
   - turn [tv](name) off
@@ -11,4 +12,4 @@
   - turn [lights](name) off
   - turn [media player](name) off
   - turn [switch](name) off
----
+```

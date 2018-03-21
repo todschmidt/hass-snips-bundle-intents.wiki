@@ -1,4 +1,5 @@
----entity_v30wEMAAm7q:
+```yaml
+entity_v30wEMAAm7q:
   name: entity
   values:
   - garage door switch
@@ -41,4 +42,4 @@
   - test
   - demo
   - bedroom lights
----
+```

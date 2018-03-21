@@ -1,4 +1,5 @@
----entity_r536GD83KAE:
+```yaml
+entity_r536GD83KAE:
   name: shopping items
   values:
   - milk
@@ -275,4 +276,4 @@
   - sponges
   - toilet bowl cleaners
   - towels
----
+```

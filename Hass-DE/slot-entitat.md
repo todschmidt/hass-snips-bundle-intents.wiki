@@ -1,5 +1,6 @@
----entity_lXMpdGmYY87:
+```yaml
+entity_lXMpdGmYY87:
   name: entitat
   values:
   - licht
----
+```

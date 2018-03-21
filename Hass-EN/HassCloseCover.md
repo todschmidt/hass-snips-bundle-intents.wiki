@@ -1,4 +1,5 @@
----intent_NwnQYoqX8xr:
+```yaml
+intent_NwnQYoqX8xr:
   name: HassCloseCover
   training_examples:
   - Close the [blinds](cover)
@@ -7,4 +8,4 @@
   - Close [blinds](cover)
   - Close the [garage door](cover)
   - Close garage door
----
+```
