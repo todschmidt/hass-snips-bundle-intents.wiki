@@ -1,5 +1,5 @@
 ### English
-* [HassTurnOn](https://github.com/tschmidty69/hass-snips-bundle-intents/wiki/HassTurnOn-english)
+* [HassTurnOn](/HassTurnOn-english)
 * [HassTurnOff](https://github.com/tschmidty69/hass-snips-bundle-intents/wiki/HassTurnOff-english)
 * [HassLightSet](https://github.com/tschmidty69/hass-snips-bundle-intents/wiki/HassLightSet-english)
 * [HassCloseCover](https://github.com/tschmidty69/hass-snips-bundle-intents/wiki/HassCloseCover-english)
