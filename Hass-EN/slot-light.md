@@ -1,4 +1,4 @@
-entity_gpMyZobQmmA:
+---entity_gpMyZobQmmA:
   name: light
   values:
   - light
@@ -33,3 +33,4 @@ entity_gpMyZobQmmA:
   - basement light
   - outside lights
   - garden light
+---

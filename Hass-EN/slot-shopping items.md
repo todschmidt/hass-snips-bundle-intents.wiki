@@ -1,4 +1,4 @@
-entity_r536GD83KAE:
+---entity_r536GD83KAE:
   name: shopping items
   values:
   - milk
@@ -275,3 +275,4 @@ entity_r536GD83KAE:
   - sponges
   - toilet bowl cleaners
   - towels
+---

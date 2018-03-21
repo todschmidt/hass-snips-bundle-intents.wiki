@@ -1,4 +1,4 @@
-intent_QQOWnMa4zel:
+---intent_QQOWnMa4zel:
   name: HassShoppingListLastItems
   training_examples:
   - Do I need to get anything from the store
@@ -11,3 +11,4 @@ intent_QQOWnMa4zel:
   - What's on my list
   - What should I get at the store
   - What is on my shopping list
+---

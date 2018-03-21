@@ -1,4 +1,4 @@
-entity_v30wEMAAm7q:
+---entity_v30wEMAAm7q:
   name: entity
   values:
   - garage door switch
@@ -41,3 +41,4 @@ entity_v30wEMAAm7q:
   - test
   - demo
   - bedroom lights
+---

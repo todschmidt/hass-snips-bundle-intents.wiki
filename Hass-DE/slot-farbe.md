@@ -1,4 +1,4 @@
-entity_Z1Ma0nNP5Zn:
+---entity_Z1Ma0nNP5Zn:
   name: farbe
   values:
   - rot
@@ -8,3 +8,4 @@ entity_Z1Ma0nNP5Zn:
   - rot
   - rot
   - rot
+---

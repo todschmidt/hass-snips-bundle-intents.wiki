@@ -1,4 +1,4 @@
-intent_qKzwyzADXQ3:
+---intent_qKzwyzADXQ3:
   name: HassTurnOff
   training_examples:
   - turn [tv](name) off
@@ -11,3 +11,4 @@ intent_qKzwyzADXQ3:
   - turn [lights](name) off
   - turn [media player](name) off
   - turn [switch](name) off
+---

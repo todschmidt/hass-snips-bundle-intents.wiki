@@ -1,4 +1,4 @@
-intent_qKk0NDOZDlx:
+---intent_qKk0NDOZDlx:
   name: HassTurnOn
   training_examples:
   - turn on [garage door switch](name)
@@ -11,3 +11,4 @@ intent_qKk0NDOZDlx:
   - turn [media player](name) on
   - turn [switch](name) on
   - turn [lights](name) on
+---

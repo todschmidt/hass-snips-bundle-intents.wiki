@@ -1,4 +1,4 @@
-entity_pyG7YeovGGG:
+---entity_pyG7YeovGGG:
   name: cover
   values:
   - garage door
@@ -31,3 +31,4 @@ entity_pyG7YeovGGG:
   - living room blinds
   - dining room blinds
   - skylight
+---

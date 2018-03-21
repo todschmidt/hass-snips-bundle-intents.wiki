@@ -1,4 +1,5 @@
-entity_lXMpdGmYY87:
+---entity_lXMpdGmYY87:
   name: entitat
   values:
   - licht
+---

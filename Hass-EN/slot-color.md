@@ -1,4 +1,4 @@
-entity_5AX3eGqn18w:
+---entity_5AX3eGqn18w:
   name: color
   values:
   - White
@@ -57,3 +57,4 @@ entity_5AX3eGqn18w:
   - Green
   - Blue
   - Navy
+---
