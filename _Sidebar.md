@@ -1,4 +1,4 @@
-### Hass-EN
+## Hass-EN
 * [HassOpenCover](https://github.com/tschmidty69/hass-snips-bundle-intents/wiki/Hass-EN-HassOpenCover)
 * [HassCloseCover](https://github.com/tschmidty69/hass-snips-bundle-intents/wiki/Hass-EN-HassCloseCover)
 * [HassShoppingListLastItems](https://github.com/tschmidty69/hass-snips-bundle-intents/wiki/Hass-EN-HassShoppingListLastItems)
@@ -12,6 +12,7 @@
 * [light](https://github.com/tschmidty69/hass-snips-bundle-intents/wiki/Hass-EN-light)
 * [entity](https://github.com/tschmidty69/hass-snips-bundle-intents/wiki/Hass-EN-entity)
 * [shopping items](https://github.com/tschmidty69/hass-snips-bundle-intents/wiki/Hass-EN-shopping-items)
+***
 ### Hass-ES
 * [HassTurnOn](https://github.com/tschmidty69/hass-snips-bundle-intents/wiki/Hass-ES-HassTurnOn)
 * [HassTurnOff](https://github.com/tschmidty69/hass-snips-bundle-intents/wiki/Hass-ES-HassTurnOff)
