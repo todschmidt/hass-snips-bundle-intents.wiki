@@ -1,15 +1,14 @@
 ```yaml
-intent_QQOWnMa4zel:
-  name: HassShoppingListLastItems
+HassShoppingListLastItems:
   training_examples:
-  - Do I need to get anything from the store
-  - List what I need from the store
-  - What do I need to get
-  - Tell me my shopping list
-  - When I go to the store what do I need to get
-  - What should we get at the store
-  - What do I need to get at the store
-  - What's on my list
-  - What should I get at the store
-  - What is on my shopping list
+    - Do I need to get anything from the store
+    - List what I need from the store
+    - What do I need to get
+    - Tell me my shopping list
+    - When I go to the store what do I need to get
+    - What should we get at the store
+    - What do I need to get at the store
+    - What's on my list
+    - What should I get at the store
+    - What is on my shopping list
 ```
