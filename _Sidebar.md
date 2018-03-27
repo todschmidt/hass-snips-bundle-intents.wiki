@@ -6,6 +6,7 @@
 * [HassTurnOn](https://github.com/tschmidty69/hass-snips-bundle-intents/wiki/Hass-EN-HassTurnOn)
 * [HassTurnOff](https://github.com/tschmidty69/hass-snips-bundle-intents/wiki/Hass-EN-HassTurnOff)
 * [HassShoppingListAddItem](https://github.com/tschmidty69/hass-snips-bundle-intents/wiki/Hass-EN-HassShoppingListAddItem)
+#### Slots
 * [cover](https://github.com/tschmidty69/hass-snips-bundle-intents/wiki/Hass-EN-cover)
 * [color](https://github.com/tschmidty69/hass-snips-bundle-intents/wiki/Hass-EN-color)
 * [light](https://github.com/tschmidty69/hass-snips-bundle-intents/wiki/Hass-EN-light)
