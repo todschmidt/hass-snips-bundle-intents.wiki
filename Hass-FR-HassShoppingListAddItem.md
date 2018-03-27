@@ -1,6 +1,7 @@
 ```yaml
-intent_dVqb0E3garE:
-  name: HassShoppingListAddItem
-  training_examples:
-  - "ajouter de la [bi\xE8re](article) \xE0 ma liste de courses"
+HassShoppingListAddItem:
+  - slots:
+      - article, article
+  - training_examples:
+      - "ajouter de la [bi\xE8re](article) \xE0 ma liste de courses"
 ```

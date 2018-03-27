@@ -1,7 +1,5 @@
 ```yaml
-entity_Z1QK6bDXVOW:
-  name: couleur
+couleur, couleur:
   values:
-  - rouge
-  - rouge
+    - 'rouge, '
 ```

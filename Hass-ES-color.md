@@ -1,6 +1,5 @@
 ```yaml
-entity_bqMbONM99On:
-  name: color
+color, color:
   values:
-  - color
+    - 'color, '
 ```

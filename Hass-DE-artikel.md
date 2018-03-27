@@ -1,8 +1,5 @@
 ```yaml
-entity_WKM5OBxgYMl:
-  name: artikel
+artikel, artikel:
   values:
-  - bier
-  - bier
-  - bier
+    - 'bier, '
 ```

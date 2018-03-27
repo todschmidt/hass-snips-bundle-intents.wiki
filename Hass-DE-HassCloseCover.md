@@ -1,6 +1,7 @@
 ```yaml
-intent_QZp4ayb5YEQ:
-  name: HassCloseCover
-  training_examples:
-  - "schlie\xDFe die [Garagent\xFCr](abdeckung)"
+HassCloseCover:
+  - slots:
+      - abdeckung, abdeckung
+  - training_examples:
+      - "schlie\xDFe die [Garagent\xFCr](abdeckung)"
 ```
