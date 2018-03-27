@@ -12,7 +12,7 @@
 * [color](https://github.com/tschmidty69/hass-snips-bundle-intents/wiki/Hass-EN-color)
 * [light](https://github.com/tschmidty69/hass-snips-bundle-intents/wiki/Hass-EN-light)
 * [entity](https://github.com/tschmidty69/hass-snips-bundle-intents/wiki/Hass-EN-entity)
-* [shopping items](https://github.com/tschmidty69/hass-snips-bundle-intents/wiki/Hass-EN-shopping-items)
+* [shopping items](https://github.com/tschmidty69/hass-snips-bundle-intents/wiki/Hass-EN-item)
 ***
 ### Hass-ES
 * [HassTurnOn](https://github.com/tschmidty69/hass-snips-bundle-intents/wiki/Hass-ES-HassTurnOn)
