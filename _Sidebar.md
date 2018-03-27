@@ -1,4 +1,5 @@
 ## Hass-EN
+#### Intents
 * [HassOpenCover](https://github.com/tschmidty69/hass-snips-bundle-intents/wiki/Hass-EN-HassOpenCover)
 * [HassCloseCover](https://github.com/tschmidty69/hass-snips-bundle-intents/wiki/Hass-EN-HassCloseCover)
 * [HassShoppingListLastItems](https://github.com/tschmidty69/hass-snips-bundle-intents/wiki/Hass-EN-HassShoppingListLastItems)
