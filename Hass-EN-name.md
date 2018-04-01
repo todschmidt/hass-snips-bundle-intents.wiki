@@ -1,3 +1,4 @@
+```yaml
 ---
 name:
   type: entity
@@ -22,3 +23,4 @@ name:
     - 'demo, '
     - bedroom lights
 ---
+```

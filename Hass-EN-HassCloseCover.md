@@ -1,3 +1,4 @@
+```yaml
 ---
 HassCloseCover:
   slots:
@@ -10,3 +11,4 @@ HassCloseCover:
     - Close the [garage door](cover)
     - Close garage door
 ---
+```

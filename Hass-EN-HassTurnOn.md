@@ -1,3 +1,4 @@
+```yaml
 ---
 HassTurnOn:
   slots:
@@ -14,3 +15,4 @@ HassTurnOn:
     - turn [switch](name) on
     - turn [lights](name) on
 ---
+```

@@ -1,3 +1,4 @@
+```yaml
 ---
 HassLightSet:
   slots:
@@ -11,3 +12,4 @@ HassLightSet:
     - Set the [living room lights](light) [red](color)
     - Turn the [porch light](light) on to [fifty percent](brightness)
 ---
+```

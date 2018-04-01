@@ -1,3 +1,4 @@
+```yaml
 ---
 color:
   type: color
@@ -17,3 +18,4 @@ color:
     - Blue
     - Navy
 ---
+```

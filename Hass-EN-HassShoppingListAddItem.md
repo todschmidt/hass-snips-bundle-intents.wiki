@@ -1,3 +1,4 @@
+```yaml
 ---
 HassShoppingListAddItem:
   slots:
@@ -11,3 +12,4 @@ HassShoppingListAddItem:
     - Remind me to get [bread](item) at the store
     - Add [eggs](item) to my shopping list
 ---
+```

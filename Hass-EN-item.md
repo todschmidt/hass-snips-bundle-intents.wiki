@@ -1,3 +1,4 @@
+```yaml
 ---
 item:
   type: shopping_items
@@ -277,3 +278,4 @@ item:
     - toilet bowl cleaners
     - towels
 ---
+```

@@ -1,3 +1,4 @@
+```yaml
 ---
 HassTurnOff:
   slots:
@@ -14,3 +15,4 @@ HassTurnOff:
     - turn [media player](name) off
     - turn [switch](name) off
 ---
+```

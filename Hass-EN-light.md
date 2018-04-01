@@ -1,3 +1,4 @@
+```yaml
 ---
 light:
   type: light
@@ -11,3 +12,4 @@ light:
     - 'outside lights, '
     - 'garden light, '
 ---
+```

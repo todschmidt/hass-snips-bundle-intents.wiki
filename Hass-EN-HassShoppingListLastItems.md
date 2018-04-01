@@ -1,3 +1,4 @@
+```yaml
 ---
 HassShoppingListLastItems:
   slots: []
@@ -13,3 +14,4 @@ HassShoppingListLastItems:
     - What should I get at the store
     - What is on my shopping list
 ---
+```
