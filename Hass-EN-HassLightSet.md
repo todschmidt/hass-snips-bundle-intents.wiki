@@ -11,5 +11,4 @@ HassLightSet:
     - Turn the [living room lights](light) down to [twenty five percent](brightness)
     - Set the [living room lights](light) [red](color)
     - Turn the [porch light](light) on to [fifty percent](brightness)
----
 ```

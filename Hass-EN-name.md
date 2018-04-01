@@ -22,5 +22,4 @@ name:
     - 'switch, '
     - 'demo, '
     - bedroom lights
----
 ```

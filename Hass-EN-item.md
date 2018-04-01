@@ -277,5 +277,4 @@ item:
     - sponges
     - toilet bowl cleaners
     - towels
----
 ```

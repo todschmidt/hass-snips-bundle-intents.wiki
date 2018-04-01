@@ -10,5 +10,4 @@ HassCloseCover:
     - Close [blinds](cover)
     - Close the [garage door](cover)
     - Close garage door
----
 ```

@@ -14,5 +14,4 @@ HassTurnOff:
     - turn [lights](name) off
     - turn [media player](name) off
     - turn [switch](name) off
----
 ```

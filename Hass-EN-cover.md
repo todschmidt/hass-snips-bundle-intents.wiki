@@ -8,5 +8,4 @@ cover:
     - dining room blinds
     - skylight
     - garage door
----
 ```

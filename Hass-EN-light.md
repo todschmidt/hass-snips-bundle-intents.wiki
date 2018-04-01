@@ -11,5 +11,4 @@ light:
     - 'basement light, '
     - 'outside lights, '
     - 'garden light, '
----
 ```

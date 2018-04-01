@@ -14,5 +14,4 @@ HassTurnOn:
     - turn [media player](name) on
     - turn [switch](name) on
     - turn [lights](name) on
----
 ```

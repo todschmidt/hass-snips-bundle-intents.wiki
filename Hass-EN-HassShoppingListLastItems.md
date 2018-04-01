@@ -13,5 +13,4 @@ HassShoppingListLastItems:
     - What's on my list
     - What should I get at the store
     - What is on my shopping list
----
 ```

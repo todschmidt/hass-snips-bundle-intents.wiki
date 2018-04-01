@@ -17,5 +17,4 @@ color:
     - Green
     - Blue
     - Navy
----
 ```
