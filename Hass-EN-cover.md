@@ -1,6 +1,6 @@
 ---
 cover:
-  type: ' cover'
+  type: cover
   values:
     - blinds
     - living room blinds

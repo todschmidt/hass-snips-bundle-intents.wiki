@@ -1,6 +1,6 @@
 ---
 item:
-  type: ' shopping_items'
+  type: shopping_items
   values:
     - milk
     - egg
