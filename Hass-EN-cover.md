@@ -1,3 +1,4 @@
+```yaml
 ---
 cover:
   type: cover
@@ -8,3 +9,4 @@ cover:
     - skylight
     - garage door
 ---
+```

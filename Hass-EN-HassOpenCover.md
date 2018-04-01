@@ -1,3 +1,4 @@
+```yaml
 ---
 HassOpenCover:
   slots:
@@ -8,3 +9,4 @@ HassOpenCover:
     - open [living room blinds](cover)
     - open [garage door](cover)
 ---
+```
