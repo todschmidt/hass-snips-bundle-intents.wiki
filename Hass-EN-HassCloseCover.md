@@ -1,5 +1,4 @@
 ---
----
 HassCloseCover:
   - slots:
       - cover, cover
@@ -10,3 +9,4 @@ HassCloseCover:
       - Close [blinds](cover)
       - Close the [garage door](cover)
       - Close garage door
+---

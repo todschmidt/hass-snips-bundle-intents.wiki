@@ -1,5 +1,4 @@
 ---
----
 HassOpenCover:
   - slots:
       - cover, cover
@@ -8,3 +7,4 @@ HassOpenCover:
       - open the [garage door](cover)
       - open [living room blinds](cover)
       - open [garage door](cover)
+---

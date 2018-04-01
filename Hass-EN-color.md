@@ -1,5 +1,6 @@
 ---
-color, color:
+color:
+  type: ' color'
   values:
     - White
     - Yellow

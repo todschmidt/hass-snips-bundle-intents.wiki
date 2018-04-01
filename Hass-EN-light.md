@@ -1,5 +1,6 @@
 ---
-light, light:
+light:
+  type: ' light'
   values:
     - 'light, '
     - 'kitchen light, '

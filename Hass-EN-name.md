@@ -1,5 +1,6 @@
 ---
-name, entity:
+name:
+  type: ' entity'
   values:
     - garage door switch
     - 'test, '
