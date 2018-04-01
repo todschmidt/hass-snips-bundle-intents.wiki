@@ -1,3 +1,5 @@
+---
+---
 HassOpenCover:
   - slots:
       - cover, cover

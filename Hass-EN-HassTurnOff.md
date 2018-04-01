@@ -1,3 +1,5 @@
+---
+---
 HassTurnOff:
   - slots:
       - name, entity

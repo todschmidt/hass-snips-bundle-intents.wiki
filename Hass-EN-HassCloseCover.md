@@ -1,3 +1,5 @@
+---
+---
 HassCloseCover:
   - slots:
       - cover, cover

@@ -1,3 +1,5 @@
+---
+---
 HassShoppingListAddItem:
   - slots:
       - item, shopping_items

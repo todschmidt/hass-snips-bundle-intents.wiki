@@ -1,3 +1,4 @@
+---
 color, color:
   values:
     - White
@@ -14,3 +15,4 @@ color, color:
     - Green
     - Blue
     - Navy
+---

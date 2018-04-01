@@ -1,3 +1,5 @@
+---
+---
 HassLightSet:
   - slots:
       - color, color

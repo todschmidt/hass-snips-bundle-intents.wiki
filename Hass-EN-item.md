@@ -1,3 +1,4 @@
+---
 item, shopping_items:
   values:
     - milk
@@ -274,3 +275,4 @@ item, shopping_items:
     - sponges
     - toilet bowl cleaners
     - towels
+---

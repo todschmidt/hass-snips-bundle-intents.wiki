@@ -1,3 +1,4 @@
+---
 cover, cover:
   values:
     - blinds
@@ -5,3 +6,4 @@ cover, cover:
     - dining room blinds
     - skylight
     - garage door
+---

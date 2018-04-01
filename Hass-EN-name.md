@@ -1,3 +1,4 @@
+---
 name, entity:
   values:
     - garage door switch
@@ -19,3 +20,4 @@ name, entity:
     - 'switch, '
     - 'demo, '
     - bedroom lights
+---
