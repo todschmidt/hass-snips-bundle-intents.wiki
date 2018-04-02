@@ -10,7 +10,7 @@ HassTurnOff:
       - [Lampen](entitat) aus überall
       - Schalte überall die [Lampen](entitat) aus
       - Schalte alle [Lichter](entitat) aus
-      - Schalte die [Lichter](entitat) im gauszen Haus aus
+      - Schalte die [Lichter](entitat) im ganzen Haus aus
       - Schalte das [Licht](entitat) überall aus
       - Schalten Sie den [Sicherheitsalarm](entitat) im Haus aus
       - schalten Sie den [Sicherheitsalarm](entitat) im Haus aus
