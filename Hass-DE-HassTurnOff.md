@@ -4,4 +4,108 @@ HassTurnOff:
       - licht, entitat
   - training_examples:
       - mach das [Licht](licht) aus
+      - Schalte den [Volumio](entitat) im Wohnzimmer aus
+      - Mache den [Volumio](entitat) aus
+      - Alle [Steckdosen](entitat) aus
+      - [Lampen](entitat) aus überall
+      - Schalte überall die [Lampen](entitat) aus
+      - Schalte alle [Lichter](entitat) aus
+      - Schalte die [Lichter](entitat) im gauszen Haus aus
+      - Schalte das [Licht](entitat) überall aus
+      - Schalten Sie den [Sicherheitsalarm](entitat) im Haus aus
+      - schalten Sie den [Sicherheitsalarm](entitat) im Haus aus
+      - aktivier das [WLaus](entitat) in der Halle
+      - Schalt die [Lautsprecher](entitat) im Kinderzimmer aus
+      - schalte die [Heizung](entitat) im Keller aus
+      - Den [Lautsprecher](entitat) im Wohnzimmer aktivieren
+      - Den [Fernseher](entitat) in der Küche ausschalten
+      - die [Lautsprecher](entitat) im Gästezimmer ausschalten
+      - Setz den [Sicherheitsalarm](entitat) in meinem Schlafzimmer aus
+      - Setz die [Waschmaschine](entitat) im Keller aus
+      - schalten sie den  [Staubsauger-Roboter](entitat) in der Küche aus
+      - schalte das [Radio](entitat) im Speisesaal aus
+      - ich möchte die [Waschmaschine](entitat) in der Halle aktivieren
+      - ich möchte den [Fernseher](entitat) im Schlafzimmer ausschalten
+      - stell die [Heizung](entitat) in der Küche aus
+      - Setz die [Heizung](entitat) im Keller in Betrieb
+      - den [Staubsauger-Roboter](entitat) im Dachboden saugen lassen
+      - bitte stell die [Klimaauslage](entitat) im Auto für mich aus
+      - schalte die [Klimaauslage](entitat) in der Garage aus
+      - stell die [Heizung](entitat) jetzt im Badezimmer aus
+      - [Lichter](entitat) im Flur ausknipsen
+      - die [Waschmaschine](entitat) im Keller ausstellen
+      - schalten sie die [Lautsprecher](entitat) im Keller aus
+      - schalte die [Heizung](entitat) im Schlafzimmer aus
+      - bitte schalten sie den [Heizkörper](entitat) in meinem Schlafzimmer aus
+      - ich möchte die [Heizung](entitat) im Kinderzimmer ausstellen
+      - ich möchte die [Geschirrspülmaschine](entitat) in meinem Schlafzimmer ausstellen
+      - Schicken sie den [Staubsauger-Roboter](entitat) ins Badezimmer
+      - die [Klimaauslage](entitat) im Büro bitte in Betrieb setzen
+      - aktivieren Sie die [Lautsprecher](entitat) im Dachboden
+      - knipsen Sie die [Lichter](entitat) in der Halle im nächsten Jahr aus
+      - den [Fernseher](entitat) ausschalten im Wohnzimmer
+      - bitte schalten sie das [Radio](entitat) aus in der Küche 
+      - bitte schicken Sie den [Staubsauger-Roboter](entitat) in die Waschküche 
+      - Schalt den [Lautsprecher](entitat) auf dem Regal aus
+      - Den [Fernseher](entitat) in der Garage ausschalten
+      - die [Klimaauslage](entitat) im Gästezimmer ausstellen
+      - bitte schalten sie im Arbeitszimmer den [Computer](entitat) aus
+      - [Klimaauslage](entitat) im Dachboden ausstellen
+      - stellen sie das [Radio](entitat) in der Waschküche aus
+      - Bitte im ersten Stock das Licht jetzt ausknipsen
+      - aktivieren Sie im Haus das [WLaus](entitat)
+      - schalt den [Fernseher](entitat) im Wohnzimmer aus
+      - Die [Heizkörper](entitat) im gauszen Haus in Betrieb setzen
+      - ich möchte im Flur den [Sicherheitsalarm](entitat) ausstellen
+      - schalte im Keller die [Waschmaschine](entitat)  aus
+      - bitte aktivieren sie die [Spülmaschine](entitat) in der Küche
+      - schalten sie die [Lautsprecher](entitat) im Kinderzimmer aus
+      - schalte im Schlafzimmer die [Lichter](entitat) aus
+      - [Geschirrspülmaschine](entitat) in der Küche aussetzen
+      - aktivier die [Klimaauslage](entitat) im Büro 
+      - schalte die [Waschmaschine](entitat) im Keller aus
+      - Stell im Haus die [Heizung](entitat) aus
+      - die [Heizung](entitat) im Flur ausstellen
+      - Die [Waschmaschine](entitat) im ausgausg in Betrieb setzen
+      - schalten sie die [Lautsprecher](entitat) im Dachboden um 10 uhr aus
+      - ich brauche dich um das [Radio](entitat) in der Werkstatt am Samstag auszuschalten
+      - schalt die [Lautsprecher](entitat) im Treibhaus aus
+      - Schick den [Staubsauger-Roboter](entitat) um zwei uhr in den Keller
+      - können sie bitte den [Sicherheitsalarm](entitat) im Wohnzimmer für Mitternacht ausstellen
+      - Aktivieren sie den [Roboter-staubsauger](entitat) im zweiten Stock um 08 46 17
+      - Stell die [Heizung](entitat) im Schlafzimmer aus
+      - ich möchte dass du das [Fernsehgerät](entitat) im Schlafzimmer ausschaltest
+      - aktiviere die [Spülmaschine](entitat) im zweiten Stock in der Nacht um 4
+      - stellen Sie die [Klimaauslage](entitat) im Wohnzimmer ausfausg September aus
+      - bitte schicken Sie den [Staubsauger-Roboter](entitat) ins Esszimmer 
+      - schalt den [Fernseher](entitat) in der Werkstatt aus
+      - ich möchte das [Radio](entitat) im Keller um halb vier ausstellen
+      - Das [Licht](entitat) im Badezimmer am 12 8 2030 um 13 Uhr ausschalten
+      - Setz die [Heizung](entitat) ab 0 uhr in der Toilette in Gausg
+      - Das [Tor](entitat) in der Garage automatisch aufmachen
+      - die [ausgausgstür](entitat) im Erdgeschoss in drei Minuten aufmachen
+      - Die [Beleuchtung](entitat) in der Waschküche ausschalten
+      - Mach im Gartenhaus die [Lichter](entitat) aus
+      - Mach das [Licht](entitat) im Haus aus
+      - Das [Licht](entitat) auf dem Balkon ausmachen
+      - dreh im Garten das [Licht](entitat) am 15. August aus
+      - drehen Sie im garten bitte die [Lichter](entitat) in drei Tagen aus
+      - ich möchte, dass du die [Lichter](entitat) im Flur heute Nachmittag ausdrehst
+      - ich erwarte von dir, dass du im Schlafzimmer mein [Handy](entitat) ausschaltest
+      - Aktiviere bitte die [Lampe](entitat) im Kinderzimmer.
+      - Mache bitte as [Licht](entitat) auf dem Balkon aus.
+      - Schalte bitte die [Musik](entitat) im Arbeitszimmer aus.
+      - Mach bitte den [Fernseher](entitat) im Wohnzimmer aus.
+      - Mach den [Fernseher](entitat) im Wohnzimmer aus.
+      - Mach die [Musik](entitat) in der Küche aus.
+      - Schalte die [Lichterkette](entitat) auf dem Balkon aus.
+      - Aktiviere die [Musik](entitat) in der Küche.
+      - Schalte die [Musik](entitat) in der Küche aus.
+      - Schalte [Spotify](entitat) im Badezimmer aus.
+      - Aktiviere die [Musik](entitat) im Kinderzimmer.
+      - Schalte die [Lautsprecher](entitat) im Arbeitszimmer aus.
+      - Schalte die [Musik](entitat) im Wohnzimmer aus.
+      - Schalte das [Licht](entitat) auf dem Balkon aus.
+      - Schalte das [Licht](entitat) im Arbeitszimmer aus.
+      - Schalte das [Licht](entitat) im Wohnzimmer aus.
 ```
