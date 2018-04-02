@@ -4,4 +4,109 @@ HassTurnOn:
       - entitat, entitat
   - training_examples:
       - mach das [Licht](entitat) an
+      - Schalte den [Volumio](entitat) im Wohnzimmer an
+      - Mache den [Volumio](entitat) an
+      - Alle [Steckdosen](entitat) an
+      - [Lampen](entitat) an überall
+      - Schalte überall die [Lampen](entitat) an
+      - Schalte alle [Lichter](entitat) an
+      - Schalte die [Lichter](entitat) im ganzen Haus an
+      - Schalte das [Licht](entitat) überall an
+      - Schalten Sie den [Sicherheitsalarm](entitat) im Haus an
+      - schalten Sie den [Sicherheitsalarm](entitat) im Haus ein
+      - aktivier das [WLAN](entitat) in der Halle
+      - Schalt die [Lautsprecher](entitat) im Kinderzimmer an
+      - schalte die [Heizung](entitat) im Keller ein
+      - Den [Lautsprecher](entitat) im Wohnzimmer aktivieren
+      - Den [Fernseher](entitat) in der Küche anschalten
+      - die [Lautsprecher](entitat) im Gästezimmer einschalten
+      - Setz den [Sicherheitsalarm](entitat) in meinem Schlafzimmer ein
+      - Setz die [Waschmaschine](entitat) im Keller ein
+      - schalten sie den  [Staubsauger-Roboter](entitat) in der Küche ein
+      - schalte das [Radio](entitat) im Speisesaal ein
+      - ich möchte die [Waschmaschine](entitat) in der Halle aktivieren
+      - ich möchte den [Fernseher](entitat) im Schlafzimmer einschalten
+      - stell die [Heizung](entitat) in der Küche an
+      - Setz die [Heizung](entitat) im Keller in Betrieb
+      - den [Staubsauger-Roboter](entitat) im Dachboden saugen lassen
+      - bitte stell die [Klimaanlage](entitat) im Auto für mich an
+      - schalte die [Klimaanlage](entitat) in der Garage ein
+      - stell die [Heizung](entitat) jetzt im Badezimmer an
+      - [Lichter](entitat) im Flur anknipsen
+      - die [Waschmaschine](entitat) im Keller anstellen
+      - schalten sie die [Lautsprecher](entitat) im Keller ein
+      - schalte die [Heizung](entitat) im Schlafzimmer an
+      - bitte schalten sie den [Heizkörper](entitat) in meinem Schlafzimmer ein
+      - ich möchte die [Heizung](entitat) im Kinderzimmer anstellen
+      - ich möchte die [Geschirrspülmaschine](entitat) in meinem Schlafzimmer einstellen
+      - Schicken sie den [Staubsauger-Roboter](entitat) ins Badezimmer
+      - die [Klimaanlage](entitat) im Büro bitte in Betrieb setzen
+      - aktivieren Sie die [Lautsprecher](entitat) im Dachboden
+      - knipsen Sie die [Lichter](entitat) in der Halle im nächsten Jahr an
+      - den [Fernseher](entitat) einschalten im Wohnzimmer
+      - bitte schalten sie das [Radio](entitat) an in der Küche 
+      - bitte schicken Sie den [Staubsauger-Roboter](entitat) in die Waschküche 
+      - Schalt den [Lautsprecher](entitat) auf dem Regal ein
+      - Den [Fernseher](entitat) in der Garage einschalten
+      - die [Klimaanlage](entitat) im Gästezimmer anstellen
+      - bitte schalten sie im Arbeitszimmer den [Computer](entitat) ein
+      - [Klimaanlage](entitat) im Dachboden einstellen
+      - stellen sie das [Radio](entitat) in der Waschküche an
+      - Bitte im ersten Stock das Licht jetzt anknipsen
+      - aktivieren Sie im Haus das [WLAN](entitat)
+      - schalt den [Fernseher](entitat) im Wohnzimmer ein
+      - Die [Heizkörper](entitat) im ganzen Haus in Betrieb setzen
+      - ich möchte im Flur den [Sicherheitsalarm](entitat) einstellen
+      - schalte im Keller die [Waschmaschine](entitat)  ein
+      - bitte aktivieren sie die [Spülmaschine](entitat) in der Küche
+      - schalten sie die [Lautsprecher](entitat) im Kinderzimmer ein
+      - schalte im Schlafzimmer die [Lichter](entitat) ein
+      - [Geschirrspülmaschine](entitat) in der Küche einsetzen
+      - aktivier die [Klimaanlage](entitat) im Büro 
+      - schalte die [Waschmaschine](entitat) im Keller ein
+      - Stell im Haus die [Heizung](entitat) an
+      - die [Heizung](entitat) im Flur anstellen
+      - Die [Waschmaschine](entitat) im Eingang in Betrieb setzen
+      - schalten sie die [Lautsprecher](entitat) im Dachboden um 10 uhr ein
+      - ich brauche dich um das [Radio](entitat) in der Werkstatt am Samstag einzuschalten
+      - schalt die [Lautsprecher](entitat) im Treibhaus ein
+      - Schick den [Staubsauger-Roboter](entitat) um zwei uhr in den Keller
+      - können sie bitte den [Sicherheitsalarm](entitat) im Wohnzimmer für Mitternacht einstellen
+      - Aktivieren sie den [Roboter-staubsauger](entitat) im zweiten Stock um 08 46 17
+      - Stell die [Heizung](entitat) im Schlafzimmer ein
+      - ich möchte dass du das [Fernsehgerät](entitat) im Schlafzimmer einschaltest
+      - aktiviere die [Spülmaschine](entitat) im zweiten Stock in der Nacht um 4
+      - stellen Sie die [Klimaanlage](entitat) im Wohnzimmer Anfang September an
+      - bitte schicken Sie den [Staubsauger-Roboter](entitat) ins Esszimmer 
+      - schalt den [Fernseher](entitat) in der Werkstatt ein
+      - ich möchte das [Radio](entitat) im Keller um halb vier anstellen
+      - Das [Licht](entitat) im Badezimmer am 12 8 2030 um 13 Uhr einschalten
+      - Setz die [Heizung](entitat) ab 0 uhr in der Toilette in Gang
+      - Das [Tor](entitat) in der Garage automatisch aufmachen
+      - die [Eingangstür](entitat) im Erdgeschoss in drei Minuten aufmachen
+      - Die [Beleuchtung](entitat) in der Waschküche anschalten
+      - Mach im Gartenhaus die [Lichter](entitat) an
+      - Mach das [Licht](entitat) im Haus an
+      - Das [Licht](entitat) auf dem Balkon anmachen
+      - dreh im Garten das [Licht](entitat) am 15. August an
+      - drehen Sie im garten bitte die [Lichter](entitat) in drei Tagen an
+      - ich möchte, dass du die [Lichter](entitat) im Flur heute Nachmittag andrehst
+      - ich erwarte von dir, dass du im Schlafzimmer mein [Handy](entitat) einschaltest
+      - Aktiviere bitte die [Lampe](entitat) im Kinderzimmer.
+      - Mache bitte as [Licht](entitat) auf dem Balkon an.
+      - Schalte bitte die [Musik](entitat) im Arbeitszimmer an.
+      - Mach bitte den [Fernseher](entitat) im Wohnzimmer an.
+      - Mach den [Fernseher](entitat) im Wohnzimmer an.
+      - Mach die [Musik](entitat) in der Küche ein.
+      - Schalte die [Lichterkette](entitat) auf dem Balkon ein.
+      - Aktiviere die [Musik](entitat) in der Küche.
+      - Schalte die [Musik](entitat) in der Küche ein.
+      - Schalte [Spotify](entitat) im Badezimmer ein.
+      - Aktiviere die [Musik](entitat) im Kinderzimmer.
+      - Schalte die [Lautsprecher](entitat) im Arbeitszimmer ein.
+      - Schalte die [Musik](entitat) im Wohnzimmer ein.
+      - Schalte das [Licht](entitat) auf dem Balkon ein.
+      - Schalte das [Licht](entitat) im Arbeitszimmer ein.
+      - Schalte das [Licht](entitat) im Wohnzimmer ein.
+
 ```
