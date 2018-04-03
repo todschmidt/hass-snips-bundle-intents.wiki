@@ -4,6 +4,7 @@ HassTurnOn:
       - entitat, entitat
   - training_examples:
       - Schalte die [Wohnzimmersteckdose](entitat) ein
+      - Schalte das [Wohnzimmerlicht] (entitat) ein
       - Schalte das [Treppenhauslicht](entitat) ein
       - Schalte das [Flurlicht](entitat) ein
       - Schalte das [Badlicht](entitat) ein
