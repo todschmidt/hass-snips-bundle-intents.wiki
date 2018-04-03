@@ -3,8 +3,9 @@ HassTurnOn:
   - slots:
       - entitat, entitat
   - training_examples:
+      - Schalte die [Wohnzimmersteckdose](entitat) ein
       - Schalte das [Treppenhauslicht](entitat) ein
-      -  Schalte das [Flurlicht](entitat) ein
+      - Schalte das [Flurlicht](entitat) ein
       - Schalte das [Badlicht](entitat) ein
       - Schalte das [Balkonlicht](entitat) ein
       - Schalte das [Kellerlicht](entitat) ein
