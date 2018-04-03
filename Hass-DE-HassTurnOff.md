@@ -3,7 +3,7 @@ HassTurnOff:
   - slots:
       - licht, entitat
   - training_examples:
-      - Schalte die Wohnzimmersteckdose (entitat) aus
+      - Schalte die [Wohnzimmersteckdose](entitat) aus
       - Schalte das [Wohnzimmerlicht](entitat) aus
       - Schalte das [Arbeitszimmerlicht](entitat) aus
       - Schalte das [Küchenlicht](entitat) aus
