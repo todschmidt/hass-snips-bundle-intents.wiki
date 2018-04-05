@@ -11,4 +11,10 @@ light:
     - 'basement light, '
     - 'outside lights, '
     - 'garden light, '
+    - 'aquarium light, '
+    - 'hall light, '
+    - 'hallway light, '
+    - 'staircase light, '
+    - 'bathroom light, '
+    - 'living room light, '
 ```
