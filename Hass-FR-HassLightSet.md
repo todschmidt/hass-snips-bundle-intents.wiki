@@ -11,6 +11,7 @@ HassLightSet:
       - "Met la [lumière de la chambre à coucher](lumiere) en [orange](couleur) et à [septante pourcent](luminosite)"
       - "Met la [lumière du salon](lumiere) en [vert](couleur) et à [soixante pourcent](luminosite)"
       - "Change la luminosité de la [lumière des escaliers](lumiere) à [trente pourcent](luminosite)"
+      - "Change la luminosité de la [lumière de la salle de bain](lumiere) à [septante-cinq pourcent](luminosite)"
       - "Règle la luminosité de la [lumière de la salle de bain](lumiere) à [huitante pourcent](luminosite)"
       - "Règle la luminosité de la [lumière de la chambre d'amis](lumiere) à [nonante pourcent](luminosite)"
       - "Règle la luminosité de la [lumière du porche](lumiere) à [soixante-dix pourcent](luminosite)"
