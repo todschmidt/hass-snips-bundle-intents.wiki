@@ -16,4 +16,5 @@ HassLightSet:
       - "Règle la luminosité de la [lumière du porche](lumiere) à [soixante-dix pourcent](luminosite)"
       - "Règle la luminosité de la [lumière du sous-sol](lumiere) à [quatre-vingt pourcent](luminosite)"
       - "Règle la luminosité de la [lumière du jardin](lumiere) à [quatre-vingt-dix pourcent](luminosite)"
+      - "Change la luminosité de la [lumière parentale](lumiere) à [octante pourcent](luminosite)"
 ```
