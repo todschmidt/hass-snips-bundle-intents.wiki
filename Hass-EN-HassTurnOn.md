@@ -18,7 +18,7 @@ HassTurnOn:
 
 @rychardeh: I've been playing with using two slots, one for room/location and one for device/fixture which I actually have separated into two intents, one oriented towards lighting and the other devices.  It works but I've not convinced myself it's a good direction yet (especially the two intents).  Still, hopefully the utterance examples are useful:
 
-`
+```
 Keep the [living room](room) [lamp](fixture) on
 Turn the [kitchen](room) [pendant](fixture) on
 Turn the [basements](room) lights on
@@ -46,11 +46,11 @@ Tunn on the [study](room) [table lamp](fixture)
 Turn on the [study](room) [lamp](fixture)
 Turn on the [study](room) [pendant](fixture) light
 Turn on the [study](room) lights
-`
+```
 
 and
 
-`
+```
 Turn the [garden](room) [step](device) lights on
 Turn on the [garden](room) [tree](device) lights
 Turn the [rice cooker](device) switch on
@@ -74,7 +74,7 @@ Switch the [family room](room) [chiller](device) on
 Switch the [basement](room) [humidifier](device) on
 Turn the [office](room) [pc](device) on
 Turn on the [laptop](device)
-`
+```
 
 
 
