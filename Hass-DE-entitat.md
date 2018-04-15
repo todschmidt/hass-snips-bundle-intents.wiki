@@ -1,5 +1,42 @@
 ```yaml
 entitat, entitat:
   values:
-    - 'licht, '
+    - licht
+    - Arbeitszimmerlicht
+    - ausgausgstür
+    - Badlicht
+    - Balkonlicht
+    - Beleuchtung
+    - Computer
+    - Fernseher
+    - Fernsehgerät
+    - Flurlicht
+    - Geschirrspülmaschine
+    - Handy
+    - Heizkörper
+    - Heizung
+    - Kellerlicht
+    - Klimaauslage
+    - Küchenlicht
+    - Lampe
+    - Lampen
+    - Lautsprecher
+    - Licht
+    - Lichter
+    - Lichterkette
+    - Musik
+    - Radio
+    - Roboter-staubsauger
+    - Sicherheitsalarm
+    - Spotify
+    - Spülmaschine
+    - Staubsauger-Roboter
+    - Steckdosen
+    - Tor
+    - Treppenhauslicht
+    - Volumio
+    - Waschmaschine
+    - WLaus
+    - Wohnzimmerlicht
+    - Wohnzimmersteckdose
 ```

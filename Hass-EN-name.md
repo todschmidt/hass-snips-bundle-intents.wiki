@@ -3,7 +3,7 @@
 name:
   type: entity
   values:
-    - 'demo, '
+    - demo
     - front door light
     - living room radio
     - radio
@@ -22,4 +22,56 @@ name:
     - living room light
     - test
     - living room tv
+    - basement floor lamp
+    - basement humidifier
+    - basements lights
+    - basement switch
+    - bedroom fan
+    - bedroom lamp
+    - boiler
+    - cellar light
+    - christmas tree lights
+    - colour scanner
+    - dining room
+    - dining room ceiling
+    - dishwasher
+    - electric blanket
+    - family room chiller
+    - fan
+    - floor lamp
+    - fridge
+    - garage door switch
+    - garden step lights
+    - garden tree lights
+    - hallway lights
+    - kitchen
+    - kitchen lights
+    - kitchen pendant
+    - laptop
+    - laser printer
+    - Living room
+    - living room fan
+    - living room lamp
+    - living room lights
+    - living room pendant
+    - master bedroom tv
+    - media player
+    - onice pc
+    - onice printer
+    - outside lights
+    - porch light
+    - printer
+    - rice cooker
+    - study light
+    - study floor lamp
+    - study lamp
+    - study lights
+    - study pendant light
+    - study switch
+    - study table lamp
+    - switch
+    - table lamp
+    - toaster
+    - tv
+    - washing machine
 ```
