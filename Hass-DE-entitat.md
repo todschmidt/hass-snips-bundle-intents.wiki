@@ -39,4 +39,5 @@ entitat, entitat:
     - WLaus
     - Wohnzimmerlicht
     - Wohnzimmersteckdose
+    - Schreibtischlampe
 ```
