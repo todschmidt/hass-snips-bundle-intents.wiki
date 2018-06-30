@@ -1,7 +1,7 @@
 ```yaml
 HassTurnOn:
   - slots:
-      - entitat, entitat
+      - name, entitat
   - training_examples:
       - Schalte die [Wohnzimmersteckdose](entitat) ein
       - Schalte das [Wohnzimmerlicht] (entitat) ein
