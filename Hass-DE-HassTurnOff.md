@@ -1,7 +1,7 @@
 ```yaml
 HassTurnOff:
   - slots:
-      - licht, entitat
+      - name, entitat
   - training_examples:
       - Schalte die [Wohnzimmersteckdose](entitat) aus
       - Schalte das [Wohnzimmerlicht](entitat) aus
