@@ -1,7 +1,7 @@
 ```yaml
 HassCloseCover:
   - slots:
-      - abdeckung, abdeckung
+      - name, abdeckung
   - training_examples:
       - "schlie\xDFe die [Garagent\xFCr](abdeckung)"
 ```
