@@ -1,7 +1,7 @@
 ```yaml
 HassOpenCover:
   - slots:
-      - abdeckung, abdeckung
+      - name, abdeckung
   - training_examples:
       - "\xD6ffne das [Garagentor](abdeckung)"
 ```
