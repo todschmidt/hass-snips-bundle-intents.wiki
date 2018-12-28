@@ -17,4 +17,9 @@ light:
     - 'staircase light, '
     - 'bathroom light, '
     - 'living room light, '
+    - 'family room light, '
+    - 'den light, '
+    - 'study light, '
+    - 'office light, '
+    - 'guest room light, '
 ```
