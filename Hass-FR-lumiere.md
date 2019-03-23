@@ -1,5 +1,5 @@
 ```yaml
 lumiere, lumiere:
   values:
-    - "lumière, "
+    - "lumière, lampe, ampoule, "
 ```
