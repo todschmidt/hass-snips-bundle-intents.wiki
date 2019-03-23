@@ -1,5 +1,5 @@
 ```yaml
 couleur, couleur:
   values:
-    - 'rouge, '
+    - 'rouge, vert, bleu, orange, violet, rose, blanc'
 ```
