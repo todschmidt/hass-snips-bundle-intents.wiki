@@ -1,7 +1,7 @@
 ```yaml
 HassCloseCover:
   - slots:
-      - volet, room
+      - volet, entite
   - training_examples:
       - Ferme la porte de [garage](volet)
       - Ferme la porte du [garage](volet)
