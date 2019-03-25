@@ -54,7 +54,7 @@
 * [HassLightSet](https://github.com/tschmidty69/hass-snips-bundle-intents/wiki/Hass-FR-HassLightSet)
 * [HassOpenCover](https://github.com/tschmidty69/hass-snips-bundle-intents/wiki/Hass-FR-HassOpenCover)
 #### Slots
-* [room](https://github.com/tschmidty69/hass-snips-bundle-intents/wiki/Hass-FR-room)
+* [room](https://github.com/tschmidty69/hass-snips-bundle-intents/wiki/Hass-FR-entite)
 * [couverture](https://github.com/tschmidty69/hass-snips-bundle-intents/wiki/Hass-FR-couverture)
 * [article](https://github.com/tschmidty69/hass-snips-bundle-intents/wiki/Hass-FR-article)
 * [lumiere](https://github.com/tschmidty69/hass-snips-bundle-intents/wiki/Hass-FR-lumiere)
