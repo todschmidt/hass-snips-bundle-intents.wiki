@@ -1,5 +1,5 @@
 ```yaml
-room, room:
+entite, entite:
   values:
     - bâtiment principal
     - atrium
