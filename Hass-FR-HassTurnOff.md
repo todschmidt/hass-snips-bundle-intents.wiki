@@ -1,7 +1,7 @@
 ```yaml
 HassTurnOff:
   - slots:
-      - entite, room
+      - entite, entite
   - training_examples:
       - éteint le [salon](entite)
       - éteint l'[étage](entite)
