@@ -1,7 +1,7 @@
 ```yaml
 HassTurnOn:
   - slots:
-      - entite, entite
+      - entite, room
   - training_examples:
       - allumer le [salon](entitie)
       - allumer l'[étage](entitie)
