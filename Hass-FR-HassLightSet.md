@@ -1,7 +1,7 @@
 ```yaml
 HassLightSet:
   - slots:
-      - room, room
+      - room, entite
       - couleur, couleur
       - luminosite, snips/percentage
   - training_examples:
