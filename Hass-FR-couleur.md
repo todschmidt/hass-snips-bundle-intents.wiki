@@ -1,11 +1,25 @@
 ```yaml
 couleur, couleur:
   values:
-    - 'rouge, '
-    - 'vert, '
-    - 'bleu, '
-    - 'orange, '
-    - 'violet, '
-    - 'rose, '
-    - 'blanc'
+    - rose vif
+    - indigo
+    - pourpre
+    - noir
+    - jaune
+    - bordeaux
+    - magenta
+    - cyan
+    - gris
+    - turquoise
+    - bleu-vert
+    - beige
+    - jaune-orange
+    - fuchsia
+    - rouge
+    - vert
+    - bleu
+    - orange
+    - violet
+    - rose
+    - blanc
 ```
