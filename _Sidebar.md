@@ -55,7 +55,7 @@
 * [HassOpenCover](https://github.com/tschmidty69/hass-snips-bundle-intents/wiki/Hass-FR-HassOpenCover)
 #### Slots
 * [entite](https://github.com/tschmidty69/hass-snips-bundle-intents/wiki/Hass-FR-entite)
-* [couverture](https://github.com/tschmidty69/hass-snips-bundle-intents/wiki/Hass-FR-volet)
+* [volet](https://github.com/tschmidty69/hass-snips-bundle-intents/wiki/Hass-FR-volet)
 * [article](https://github.com/tschmidty69/hass-snips-bundle-intents/wiki/Hass-FR-article)
 * [lumiere](https://github.com/tschmidty69/hass-snips-bundle-intents/wiki/Hass-FR-lumiere)
 * [couleur](https://github.com/tschmidty69/hass-snips-bundle-intents/wiki/Hass-FR-couleur)
