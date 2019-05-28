@@ -1,3 +1,4 @@
+```yaml
 ---
 HassTurnOn:
   slots:
@@ -24,3 +25,4 @@ HassTurnOn:
       - accendi [albero di natale](nome)
       - attiva [albero di natale](nome)
       - accendi [luminarie](nome)
+```
