@@ -61,4 +61,4 @@
 * [couleur](https://github.com/tschmidty69/hass-snips-bundle-intents/wiki/Hass-FR-couleur)
 ## Hass-IT
 #### Intents
-* [HassTurnOn](https://github.com/tschmidty69/hass-snips-bundle-intents/wiki/HASS_IT)
+* [HassTurnOn](https://github.com/tschmidty69/hass-snips-bundle-intents/wiki/Hass-IT-HassTurnOn)
