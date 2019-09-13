@@ -1,3 +1,4 @@
+```yaml
 ---
 HassTurnOn:
   slots:
@@ -63,3 +64,4 @@ HassTurnOn:
     - Switch the [basement humidifier](name) on
     - Turn the [onice pc](name) on
     - Turn on the [laptop](name)
+```
