@@ -59,3 +59,6 @@
 * [article](https://github.com/tschmidty69/hass-snips-bundle-intents/wiki/Hass-FR-article)
 * [lumiere](https://github.com/tschmidty69/hass-snips-bundle-intents/wiki/Hass-FR-lumiere)
 * [couleur](https://github.com/tschmidty69/hass-snips-bundle-intents/wiki/Hass-FR-couleur)
+## Hass-IT
+#### Intents
+* [HassTurnOn](https://github.com/tschmidty69/hass-snips-bundle-intents/wiki/HASS_IT)
