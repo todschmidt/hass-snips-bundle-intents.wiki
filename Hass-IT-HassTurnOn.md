@@ -1,1 +1,65 @@
-Test
+---
+HassTurnOn:
+  slots:
+      - name, entity
+  training_examples:
+    - turn [tv](name) on
+    - turn on the [outside lights](name)
+    - turn on the [kitchen lights](name)
+    - turn the [garage door switch](name) on
+    - turn the [master bedroom tv](name) on
+    - turn on [living room lights](name)
+    - turn on [light](name)
+    - turn [lights](name) on
+    - turn [media player](name) on
+    - turn [switch](name) on
+    - Keep the [living room lamp](name) on
+    - Turn the [kitchen pendant](name) on
+    - Turn the [basements lights](name) on
+    - Turn on all the [kitchen lights](name)
+    - Turn the [garden tree lights](name) on
+    - Turn the [christmas tree lights](name) on
+    - Switch on the [christmas tree lights](name)
+    - Turn onthe [garden tree lights](name)
+    - Put the [basements lights](name) on
+    - Put the [cellar](name) light on
+    - Switch the [basement floor lamp](name) on
+    - Switch the [bedroom lamp](name) on
+    - Switch on the [living room pendant](name)
+    - Turn the [dining room](name) light on
+    - Switch the [dining room ceiling](name) light on
+    - [Living room](name) pendant on
+    - Lights on in the [kitchen](name) please
+    - Switch the [porch](name) light on
+    - turn on the [hallway lights](name)
+    - Turn on all the lights in the [study](name)
+    - Turn on the [table lamp](name)
+    - Turn on the [floor lamp](name)
+    - Turn on the [study floor lamp](name)
+    - Tunn on the [study table lamp](name)
+    - Turn on the [study lamp](name)
+    - Turn on the [study pendant light](name)
+    - Turn on the [study lights](name)
+    - Turn the [garden step lights](name) on
+    - Turn on the [garden tree lights](name)
+    - Turn the [rice cooker](name) switch on
+    - Turn on the [study switch](name)
+    - Turn on the [dishwasher](name)
+    - Turn on the [fridge](name)
+    - Turn on the [bedroom fan](name)
+    - Turn on the [living room fan](name)
+    - Turn on the [toaster](name)
+    - Turn on the [rice cooker](name)
+    - Turn on the [boiler](name)
+    - Turn on the [electric blanket](name)
+    - Turn on the [basement switch](name)
+    - Turn on the [fan](name)
+    - Switch the [washing machine](name) on
+    - Switch the [printer](name) on
+    - Switch the [onice printer](name) on
+    - Switch the [colour scanner](name) on
+    - Turn the [laser printer](name) on
+    - Switch the [family room chiller](name) on
+    - Switch the [basement humidifier](name) on
+    - Turn the [onice pc](name) on
+    - Turn on the [laptop](name)
