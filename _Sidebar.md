@@ -61,4 +61,7 @@
 * [couleur](https://github.com/tschmidty69/hass-snips-bundle-intents/wiki/Hass-FR-couleur)
 ## Hass-IT
 #### Intents
+* [HassOpenCover](https://github.com/tschmidty69/hass-snips-bundle-intents/wiki/Hass-IT-HassOpenCover)
+* [HassCloseCover](https://github.com/tschmidty69/hass-snips-bundle-intents/wiki/Hass-IT-HassCloseCover)
+* [HassShoppingListLastItems](https://github.com/tschmidty69/hass-snips-bundle-intents/wiki/Hass-IT-HassShoppingListLastItems)
 * [HassTurnOn](https://github.com/tschmidty69/hass-snips-bundle-intents/wiki/Hass-IT-HassTurnOn)
