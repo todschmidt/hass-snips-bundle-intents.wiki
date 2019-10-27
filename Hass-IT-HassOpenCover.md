@@ -2,10 +2,10 @@
 ---
 HassOpenCover:
   slots:
-    - cover, cover
+    - copertura, copertura
   training_examples:
-    - apri le [dining room blinds](cover)
-    - apri il [garage door](cover)
-    - apri [living room blinds](cover)
-    - apri [garage door](cover)
+    - apri le [persiane della sala da pranzo](copertura)
+    - apri la [porta del garage](copertura)
+    - apri [persiane del soggiorno](copertura)
+    - apri [porta del garage](copertura)
 ```
